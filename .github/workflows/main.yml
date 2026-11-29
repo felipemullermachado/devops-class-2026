@@ -21,7 +21,7 @@ jobs:
         shell: python
   segundo-job:
     name: "Instalação do ambiente NodeJS"
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: "Verificar versão do Node"
         run: node --version
